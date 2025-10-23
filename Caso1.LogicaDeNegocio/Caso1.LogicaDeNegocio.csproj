@@ -43,6 +43,16 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Servicios\ActualizarServicio\ActualizarServicioLN.cs" />
+    <Compile Include="Servicios\CrearServicios\CrearServiciosLN.cs" />
+    <Compile Include="Servicios\ListarServicios\ListarServiciosLN.cs" />
+    <Compile Include="Servicios\ObtenerServicioPorId\ObtenerServicioPorIdLN.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Caso1.Abstracciones\Caso1.Abstracciones.csproj">
+      <Project>{2ED92B89-DFF1-4F07-9970-7C000D35826A}</Project>
+      <Name>Caso1.Abstracciones</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
